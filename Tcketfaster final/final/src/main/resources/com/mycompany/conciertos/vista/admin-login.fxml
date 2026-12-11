@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.mycompany.conciertos.controller.AdminLoginController" fitToWidth="true" fitToHeight="true" styleClass="app-root dark-scroll">
+ <StackPane style="-fx-padding:24;">
+  <VBox alignment="CENTER" spacing="17" maxWidth="440" styleClass="glass-panel">
+   <StackPane styleClass="brand-orb"/>
+   <Label text="Acceso administrativo" styleClass="welcome-title"/>
+   <Label text="Ingresa tus credenciales de trabajador" styleClass="muted-text" wrapText="true"/>
+   <Label text="Número de trabajador" styleClass="field-label"/>
+   <TextField fx:id="txtNumero" promptText="Ej. ADM001" maxWidth="Infinity"/>
+   <Label text="Contraseña" styleClass="field-label"/>
+   <PasswordField fx:id="txtContrasena" promptText="Contraseña" maxWidth="Infinity"/>
+   <Button text="Iniciar sesión" onAction="#iniciarSesion" maxWidth="Infinity" styleClass="primary-button"/>
+   <Label fx:id="lblMensaje" wrapText="true"/>
+   <Button text="Volver" onAction="#volver" styleClass="link-button"/>
+  </VBox>
+ </StackPane>
+</ScrollPane>
