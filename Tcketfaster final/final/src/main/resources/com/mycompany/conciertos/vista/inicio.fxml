@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.mycompany.conciertos.controller.InicioController" fitToWidth="true" fitToHeight="true" styleClass="app-root dark-scroll">
+ <StackPane style="-fx-padding:24;">
+  <VBox alignment="CENTER" spacing="20" maxWidth="470" styleClass="glass-panel">
+   <StackPane styleClass="brand-orb"/>
+   <Label text="Bienvenido" styleClass="welcome-title"/>
+   <Label text="Sistema de gestión y venta de boletos" styleClass="muted-text" wrapText="true"/>
+   <Button text="Ingresar como cliente" onAction="#abrirCliente" maxWidth="Infinity" styleClass="primary-button"/>
+   <Button text="Ingresar como administrador" onAction="#abrirAdmin" maxWidth="Infinity" styleClass="secondary-button"/>
+   <Label text="JavaFX · Maven · SQLite" styleClass="muted-text"/>
+  </VBox>
+ </StackPane>
+</ScrollPane>
